@@ -2,6 +2,14 @@
 
 A one-page checklist before you send any GST invoice. Tick each line.
 
+## Free sample download
+
+**[Download the free GST invoice Excel sample](GST-Invoice-Pack-FREE-SAMPLE.xlsx)** — printable invoice (10 lines, CGST/SGST/IGST auto-split) + 20-row sales register with OVERDUE flag. No signup. Try sample first.
+
+Full pack ₹399 Instamojo https://shaikfaheed.myinstamojo.com/product/gst-invoice-billing-pack-pro/ · $12 Gumroad https://faheedbaba.gumroad.com/l/gst-invoice-billing-pack-pro
+
+Honest limits: Excel/Google Sheets template, not cloud accounting, not GST filing; verify HSN/rates with CA.
+
 ## 1. Fields every tax invoice needs
 - [ ] Your shop name, address and GSTIN
 - [ ] Invoice number (unique, in sequence) and invoice date
