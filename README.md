@@ -1,3 +1,11 @@
+## GST invoice format in Excel — free sample
+
+Download `GST-Invoice-Pack-FREE-SAMPLE.xlsx` from this repo: a printable GST invoice (10 lines) with automatic CGST/SGST/IGST split, plus a 20-row sales register with overdue flags. No signup and no monthly fee.
+
+The full GST Invoice + Billing Pack Pro (₹399 one-time) adds the complete invoice, register, payment follow-up and GSTR summary helpers, with setup help and a 14-day refund: https://shaikfaheed.myinstamojo.com/product/gst-invoice-billing-pack-pro/
+
+Note: Excel/Google Sheets template, not cloud accounting or a GST filing service. Verify HSN codes and rates with your CA.
+
 # GST Invoice Checklist for Small Shops (Free)
 
 A one-page checklist before you send any GST invoice. Tick each line.
